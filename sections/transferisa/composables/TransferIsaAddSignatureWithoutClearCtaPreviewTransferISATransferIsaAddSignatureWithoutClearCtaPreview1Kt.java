@@ -1,0 +1,16 @@
+package com.moneyfarm.sections.transferisa.composables;
+
+import androidx.constraintlayout.widget.ConstraintLayout;
+import com.airbnb.android.showkase.models.ShowkaseBrowserComponent;
+import kotlin.Metadata;
+
+/* compiled from: TransferIsaAddSignatureWithoutClearCtaPreviewTransferISATransferIsaAddSignatureWithoutClearCtaPreview1.kt */
+@Metadata(d1 = {"\u0000\n\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\"\u0011\u0010\u0000\u001a\u00020\u0001¢\u0006\b\n\u0000\u001a\u0004\b\u0002\u0010\u0003¨\u0006\u0004"}, d2 = {"TransferIsaAddSignatureWithoutClearCtaPreviewTransferISATransferIsaAddSignatureWithoutClearCtaPreview1", "Lcom/airbnb/android/showkase/models/ShowkaseBrowserComponent;", "getTransferIsaAddSignatureWithoutClearCtaPreviewTransferISATransferIsaAddSignatureWithoutClearCtaPreview1", "()Lcom/airbnb/android/showkase/models/ShowkaseBrowserComponent;", "app_playStoreRelease"}, k = 2, mv = {2, 2, 0}, xi = ConstraintLayout.LayoutParams.Table.LAYOUT_CONSTRAINT_VERTICAL_CHAINSTYLE)
+/* loaded from: classes11.dex */
+public final class TransferIsaAddSignatureWithoutClearCtaPreviewTransferISATransferIsaAddSignatureWithoutClearCtaPreview1Kt {
+    private static final ShowkaseBrowserComponent TransferIsaAddSignatureWithoutClearCtaPreviewTransferISATransferIsaAddSignatureWithoutClearCtaPreview1 = new ShowkaseBrowserComponent("com.moneyfarm.sections.transferisa.composables_TransferIsaAddSignatureWithoutClearCtaPreview_null_TransferISA_TransferIsaAddSignatureWithoutClearCtaPreview_1_null", "Transfer ISA", "TransferIsaAddSignatureWithoutClearCtaPreview", "", ComposableSingletons$TransferIsaAddSignatureWithoutClearCtaPreviewTransferISATransferIsaAddSignatureWithoutClearCtaPreview1Kt.INSTANCE.getLambda$1182778951$app_playStoreRelease(), null, false, null, null, null, null, 1952, null);
+
+    public static final ShowkaseBrowserComponent getTransferIsaAddSignatureWithoutClearCtaPreviewTransferISATransferIsaAddSignatureWithoutClearCtaPreview1() {
+        return TransferIsaAddSignatureWithoutClearCtaPreviewTransferISATransferIsaAddSignatureWithoutClearCtaPreview1;
+    }
+}

@@ -1,0 +1,149 @@
+package com.moneyfarm.data.publicApi.payment;
+
+import androidx.constraintlayout.widget.ConstraintLayout;
+import com.google.gson.annotations.SerializedName;
+import io.sentry.protocol.Request;
+import java.lang.annotation.Annotation;
+import kotlin.Lazy;
+import kotlin.LazyKt;
+import kotlin.LazyThreadSafetyMode;
+import kotlin.Metadata;
+import kotlin.jvm.JvmStatic;
+import kotlin.jvm.functions.Function0;
+import kotlin.jvm.internal.DefaultConstructorMarker;
+import kotlin.jvm.internal.Intrinsics;
+import kotlinx.serialization.KSerializer;
+import kotlinx.serialization.SerialName;
+import kotlinx.serialization.Serializable;
+import kotlinx.serialization.descriptors.SerialDescriptor;
+import kotlinx.serialization.encoding.CompositeEncoder;
+import kotlinx.serialization.internal.EnumsKt;
+import kotlinx.serialization.internal.PluginExceptionsKt;
+import kotlinx.serialization.internal.SerializationConstructorMarker;
+
+/* compiled from: PaymentOrderPaymentMethod.kt */
+@Metadata(d1 = {"\u0000J\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\f\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\b\u0087\b\u0018\u0000 &2\u00020\u0001:\u0002%&B\u0017\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005¢\u0006\u0004\b\u0006\u0010\u0007B/\b\u0010\u0012\u0006\u0010\b\u001a\u00020\t\u0012\b\u0010\u0002\u001a\u0004\u0018\u00010\u0003\u0012\b\u0010\u0004\u001a\u0004\u0018\u00010\u0005\u0012\b\u0010\n\u001a\u0004\u0018\u00010\u000b¢\u0006\u0004\b\u0006\u0010\fJ\t\u0010\u0014\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0015\u001a\u00020\u0005HÆ\u0003J\u001d\u0010\u0016\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u0005HÆ\u0001J\u0013\u0010\u0017\u001a\u00020\u00182\b\u0010\u0019\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u001a\u001a\u00020\tHÖ\u0001J\t\u0010\u001b\u001a\u00020\u001cHÖ\u0001J%\u0010\u001d\u001a\u00020\u001e2\u0006\u0010\u001f\u001a\u00020\u00002\u0006\u0010 \u001a\u00020!2\u0006\u0010\"\u001a\u00020#H\u0001¢\u0006\u0002\b$R\u001c\u0010\u0002\u001a\u00020\u00038\u0006X\u0087\u0004¢\u0006\u000e\n\u0000\u0012\u0004\b\r\u0010\u000e\u001a\u0004\b\u000f\u0010\u0010R\u001c\u0010\u0004\u001a\u00020\u00058\u0006X\u0087\u0004¢\u0006\u000e\n\u0000\u0012\u0004\b\u0011\u0010\u000e\u001a\u0004\b\u0012\u0010\u0013¨\u0006'"}, d2 = {"Lcom/moneyfarm/data/publicApi/payment/PaymentOrderPaymentMethod;", "", "type", "Lcom/moneyfarm/data/publicApi/payment/PaymentMethodType;", "details", "Lcom/moneyfarm/data/publicApi/payment/PaymentOrderPaymentMethodDetails;", "<init>", "(Lcom/moneyfarm/data/publicApi/payment/PaymentMethodType;Lcom/moneyfarm/data/publicApi/payment/PaymentOrderPaymentMethodDetails;)V", "seen0", "", "serializationConstructorMarker", "Lkotlinx/serialization/internal/SerializationConstructorMarker;", "(ILcom/moneyfarm/data/publicApi/payment/PaymentMethodType;Lcom/moneyfarm/data/publicApi/payment/PaymentOrderPaymentMethodDetails;Lkotlinx/serialization/internal/SerializationConstructorMarker;)V", "getType$annotations", "()V", "getType", "()Lcom/moneyfarm/data/publicApi/payment/PaymentMethodType;", "getDetails$annotations", "getDetails", "()Lcom/moneyfarm/data/publicApi/payment/PaymentOrderPaymentMethodDetails;", "component1", "component2", "copy", "equals", "", Request.JsonKeys.OTHER, "hashCode", "toString", "", "write$Self", "", "self", "output", "Lkotlinx/serialization/encoding/CompositeEncoder;", "serialDesc", "Lkotlinx/serialization/descriptors/SerialDescriptor;", "write$Self$data_playStoreRelease", "$serializer", "Companion", "data_playStoreRelease"}, k = 1, mv = {2, 2, 0}, xi = ConstraintLayout.LayoutParams.Table.LAYOUT_CONSTRAINT_VERTICAL_CHAINSTYLE)
+@Serializable
+/* loaded from: classes9.dex */
+public final /* data */ class PaymentOrderPaymentMethod {
+
+    @SerializedName("details")
+    private final PaymentOrderPaymentMethodDetails details;
+
+    @SerializedName("type")
+    private final PaymentMethodType type;
+
+    /* renamed from: Companion, reason: from kotlin metadata */
+    public static final Companion INSTANCE = new Companion(null);
+    private static final Lazy<KSerializer<Object>>[] $childSerializers = {LazyKt.lazy(LazyThreadSafetyMode.PUBLICATION, new Function0() { // from class: com.moneyfarm.data.publicApi.payment.PaymentOrderPaymentMethod$$ExternalSyntheticLambda0
+        @Override // kotlin.jvm.functions.Function0
+        public final Object invoke() {
+            KSerializer _childSerializers$_anonymous_;
+            _childSerializers$_anonymous_ = PaymentOrderPaymentMethod._childSerializers$_anonymous_();
+            return _childSerializers$_anonymous_;
+        }
+    }), null};
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final /* synthetic */ KSerializer _childSerializers$_anonymous_() {
+        return EnumsKt.createAnnotatedEnumSerializer("com.moneyfarm.data.publicApi.payment.PaymentMethodType", PaymentMethodType.values(), new String[]{"direct-debit", "psd2", "bank-transfer", "third-party-direct-debit"}, new Annotation[][]{null, null, null, null}, null);
+    }
+
+    public static /* synthetic */ PaymentOrderPaymentMethod copy$default(PaymentOrderPaymentMethod paymentOrderPaymentMethod, PaymentMethodType paymentMethodType, PaymentOrderPaymentMethodDetails paymentOrderPaymentMethodDetails, int i, Object obj) {
+        if ((i & 1) != 0) {
+            paymentMethodType = paymentOrderPaymentMethod.type;
+        }
+        if ((i & 2) != 0) {
+            paymentOrderPaymentMethodDetails = paymentOrderPaymentMethod.details;
+        }
+        return paymentOrderPaymentMethod.copy(paymentMethodType, paymentOrderPaymentMethodDetails);
+    }
+
+    @SerialName("details")
+    public static /* synthetic */ void getDetails$annotations() {
+    }
+
+    @SerialName("type")
+    public static /* synthetic */ void getType$annotations() {
+    }
+
+    /* renamed from: component1, reason: from getter */
+    public final PaymentMethodType getType() {
+        return this.type;
+    }
+
+    /* renamed from: component2, reason: from getter */
+    public final PaymentOrderPaymentMethodDetails getDetails() {
+        return this.details;
+    }
+
+    public final PaymentOrderPaymentMethod copy(PaymentMethodType type, PaymentOrderPaymentMethodDetails details) {
+        Intrinsics.checkNotNullParameter(type, "type");
+        Intrinsics.checkNotNullParameter(details, "details");
+        return new PaymentOrderPaymentMethod(type, details);
+    }
+
+    public boolean equals(Object other) {
+        if (this == other) {
+            return true;
+        }
+        if (!(other instanceof PaymentOrderPaymentMethod)) {
+            return false;
+        }
+        PaymentOrderPaymentMethod paymentOrderPaymentMethod = (PaymentOrderPaymentMethod) other;
+        return this.type == paymentOrderPaymentMethod.type && Intrinsics.areEqual(this.details, paymentOrderPaymentMethod.details);
+    }
+
+    public int hashCode() {
+        return (this.type.hashCode() * 31) + this.details.hashCode();
+    }
+
+    public String toString() {
+        return "PaymentOrderPaymentMethod(type=" + this.type + ", details=" + this.details + ")";
+    }
+
+    /* compiled from: PaymentOrderPaymentMethod.kt */
+    @Metadata(d1 = {"\u0000\u0016\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\f\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005¨\u0006\u0007"}, d2 = {"Lcom/moneyfarm/data/publicApi/payment/PaymentOrderPaymentMethod$Companion;", "", "<init>", "()V", "serializer", "Lkotlinx/serialization/KSerializer;", "Lcom/moneyfarm/data/publicApi/payment/PaymentOrderPaymentMethod;", "data_playStoreRelease"}, k = 1, mv = {2, 2, 0}, xi = ConstraintLayout.LayoutParams.Table.LAYOUT_CONSTRAINT_VERTICAL_CHAINSTYLE)
+    /* loaded from: classes9.dex */
+    public static final class Companion {
+        private Companion() {
+        }
+
+        public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {
+            this();
+        }
+
+        public final KSerializer<PaymentOrderPaymentMethod> serializer() {
+            return PaymentOrderPaymentMethod$$serializer.INSTANCE;
+        }
+    }
+
+    public /* synthetic */ PaymentOrderPaymentMethod(int i, PaymentMethodType paymentMethodType, PaymentOrderPaymentMethodDetails paymentOrderPaymentMethodDetails, SerializationConstructorMarker serializationConstructorMarker) {
+        if (3 != (i & 3)) {
+            PluginExceptionsKt.throwMissingFieldException(i, 3, PaymentOrderPaymentMethod$$serializer.INSTANCE.getDescriptor());
+        }
+        this.type = paymentMethodType;
+        this.details = paymentOrderPaymentMethodDetails;
+    }
+
+    @JvmStatic
+    public static final /* synthetic */ void write$Self$data_playStoreRelease(PaymentOrderPaymentMethod self, CompositeEncoder output, SerialDescriptor serialDesc) {
+        output.encodeSerializableElement(serialDesc, 0, $childSerializers[0].getValue(), self.type);
+        output.encodeSerializableElement(serialDesc, 1, PaymentOrderPaymentMethodDetails$$serializer.INSTANCE, self.details);
+    }
+
+    public PaymentOrderPaymentMethod(PaymentMethodType type, PaymentOrderPaymentMethodDetails details) {
+        Intrinsics.checkNotNullParameter(type, "type");
+        Intrinsics.checkNotNullParameter(details, "details");
+        this.type = type;
+        this.details = details;
+    }
+
+    public final PaymentMethodType getType() {
+        return this.type;
+    }
+
+    public final PaymentOrderPaymentMethodDetails getDetails() {
+        return this.details;
+    }
+}

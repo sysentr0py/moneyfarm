@@ -1,0 +1,47 @@
+package com.moneyfarm.databinding;
+
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.LinearLayout;
+import androidx.viewbinding.ViewBinding;
+import androidx.viewbinding.ViewBindings;
+import com.moneyfarm.R;
+import com.moneyfarm.ui.ScreenFormPage;
+
+/* loaded from: classes9.dex */
+public final class ScreenPasscodeRequireBinding implements ViewBinding {
+    public final ScreenFormPage formPage;
+    private final LinearLayout rootView;
+
+    private ScreenPasscodeRequireBinding(LinearLayout linearLayout, ScreenFormPage screenFormPage) {
+        this.rootView = linearLayout;
+        this.formPage = screenFormPage;
+    }
+
+    @Override // androidx.viewbinding.ViewBinding
+    public LinearLayout getRoot() {
+        return this.rootView;
+    }
+
+    public static ScreenPasscodeRequireBinding inflate(LayoutInflater layoutInflater) {
+        return inflate(layoutInflater, null, false);
+    }
+
+    public static ScreenPasscodeRequireBinding inflate(LayoutInflater layoutInflater, ViewGroup viewGroup, boolean z) {
+        View inflate = layoutInflater.inflate(R.layout.screen_passcode_require, viewGroup, false);
+        if (z) {
+            viewGroup.addView(inflate);
+        }
+        return bind(inflate);
+    }
+
+    public static ScreenPasscodeRequireBinding bind(View view) {
+        int i = R.id.formPage;
+        ScreenFormPage screenFormPage = (ScreenFormPage) ViewBindings.findChildViewById(view, i);
+        if (screenFormPage != null) {
+            return new ScreenPasscodeRequireBinding((LinearLayout) view, screenFormPage);
+        }
+        throw new NullPointerException("Missing required view with ID: ".concat(view.getResources().getResourceName(i)));
+    }
+}

@@ -1,0 +1,45 @@
+package com.moneyfarm.ui.compose;
+
+import androidx.compose.runtime.Composer;
+import androidx.compose.runtime.ComposerKt;
+import androidx.compose.runtime.internal.ComposableLambdaKt;
+import androidx.constraintlayout.widget.ConstraintLayout;
+import kotlin.Metadata;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function2;
+
+/* compiled from: SimpleCardWithHeaderPreviewDefaultGroupSimpleCardWithHeaderPreview.kt */
+@Metadata(k = 3, mv = {2, 2, 0}, xi = ConstraintLayout.LayoutParams.Table.LAYOUT_CONSTRAINT_VERTICAL_CHAINSTYLE)
+/* loaded from: classes11.dex */
+public final class ComposableSingletons$SimpleCardWithHeaderPreviewDefaultGroupSimpleCardWithHeaderPreviewKt {
+    public static final ComposableSingletons$SimpleCardWithHeaderPreviewDefaultGroupSimpleCardWithHeaderPreviewKt INSTANCE = new ComposableSingletons$SimpleCardWithHeaderPreviewDefaultGroupSimpleCardWithHeaderPreviewKt();
+    private static Function2<Composer, Integer, Unit> lambda$105120179 = ComposableLambdaKt.composableLambdaInstance(105120179, false, new Function2() { // from class: com.moneyfarm.ui.compose.ComposableSingletons$SimpleCardWithHeaderPreviewDefaultGroupSimpleCardWithHeaderPreviewKt$$ExternalSyntheticLambda0
+        @Override // kotlin.jvm.functions.Function2
+        public final Object invoke(Object obj, Object obj2) {
+            Unit lambda_105120179$lambda$0;
+            lambda_105120179$lambda$0 = ComposableSingletons$SimpleCardWithHeaderPreviewDefaultGroupSimpleCardWithHeaderPreviewKt.lambda_105120179$lambda$0((Composer) obj, ((Integer) obj2).intValue());
+            return lambda_105120179$lambda$0;
+        }
+    });
+
+    public final Function2<Composer, Integer, Unit> getLambda$105120179$app_playStoreRelease() {
+        return lambda$105120179;
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final Unit lambda_105120179$lambda$0(Composer composer, int i) {
+        ComposerKt.sourceInformation(composer, "C14@683L29:SimpleCardWithHeaderPreviewDefaultGroupSimpleCardWithHeaderPreview.kt#b118cj");
+        if (composer.shouldExecute((i & 3) != 2, i & 1)) {
+            if (ComposerKt.isTraceInProgress()) {
+                ComposerKt.traceEventStart(105120179, i, -1, "com.moneyfarm.ui.compose.ComposableSingletons$SimpleCardWithHeaderPreviewDefaultGroupSimpleCardWithHeaderPreviewKt.lambda$105120179.<anonymous> (SimpleCardWithHeaderPreviewDefaultGroupSimpleCardWithHeaderPreview.kt:14)");
+            }
+            SimpleCardWithHeaderKt.SimpleCardWithHeaderPreview(composer, 0);
+            if (ComposerKt.isTraceInProgress()) {
+                ComposerKt.traceEventEnd();
+            }
+        } else {
+            composer.skipToGroupEnd();
+        }
+        return Unit.INSTANCE;
+    }
+}

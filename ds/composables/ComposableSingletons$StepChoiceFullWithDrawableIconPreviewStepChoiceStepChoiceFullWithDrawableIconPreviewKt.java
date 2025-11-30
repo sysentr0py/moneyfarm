@@ -1,0 +1,48 @@
+package com.moneyfarm.ds.composables;
+
+import androidx.compose.runtime.Composer;
+import androidx.compose.runtime.ComposerKt;
+import androidx.compose.runtime.internal.ComposableLambdaKt;
+import androidx.constraintlayout.widget.ConstraintLayout;
+import kotlin.Metadata;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function2;
+
+/* compiled from: StepChoiceFullWithDrawableIconPreviewStepChoiceStepChoiceFullWithDrawableIconPreview.kt */
+@Metadata(k = 3, mv = {2, 2, 0}, xi = ConstraintLayout.LayoutParams.Table.LAYOUT_CONSTRAINT_VERTICAL_CHAINSTYLE)
+/* loaded from: classes9.dex */
+public final class ComposableSingletons$StepChoiceFullWithDrawableIconPreviewStepChoiceStepChoiceFullWithDrawableIconPreviewKt {
+    public static final ComposableSingletons$StepChoiceFullWithDrawableIconPreviewStepChoiceStepChoiceFullWithDrawableIconPreviewKt INSTANCE = new ComposableSingletons$StepChoiceFullWithDrawableIconPreviewStepChoiceStepChoiceFullWithDrawableIconPreviewKt();
+
+    /* renamed from: lambda$-420523900, reason: not valid java name */
+    private static Function2<Composer, Integer, Unit> f344lambda$420523900 = ComposableLambdaKt.composableLambdaInstance(-420523900, false, new Function2() { // from class: com.moneyfarm.ds.composables.ComposableSingletons$StepChoiceFullWithDrawableIconPreviewStepChoiceStepChoiceFullWithDrawableIconPreviewKt$$ExternalSyntheticLambda0
+        @Override // kotlin.jvm.functions.Function2
+        public final Object invoke(Object obj, Object obj2) {
+            Unit lambda__420523900$lambda$0;
+            lambda__420523900$lambda$0 = ComposableSingletons$StepChoiceFullWithDrawableIconPreviewStepChoiceStepChoiceFullWithDrawableIconPreviewKt.lambda__420523900$lambda$0((Composer) obj, ((Integer) obj2).intValue());
+            return lambda__420523900$lambda$0;
+        }
+    });
+
+    /* renamed from: getLambda$-420523900$designSystem_playStoreRelease, reason: not valid java name */
+    public final Function2<Composer, Integer, Unit> m11856getLambda$420523900$designSystem_playStoreRelease() {
+        return f344lambda$420523900;
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final Unit lambda__420523900$lambda$0(Composer composer, int i) {
+        ComposerKt.sourceInformation(composer, "C14@734L39:StepChoiceFullWithDrawableIconPreviewStepChoiceStepChoiceFullWithDrawableIconPreview.kt#o4hur0");
+        if (composer.shouldExecute((i & 3) != 2, i & 1)) {
+            if (ComposerKt.isTraceInProgress()) {
+                ComposerKt.traceEventStart(-420523900, i, -1, "com.moneyfarm.ds.composables.ComposableSingletons$StepChoiceFullWithDrawableIconPreviewStepChoiceStepChoiceFullWithDrawableIconPreviewKt.lambda$-420523900.<anonymous> (StepChoiceFullWithDrawableIconPreviewStepChoiceStepChoiceFullWithDrawableIconPreview.kt:14)");
+            }
+            StepChoiceKt.StepChoiceFullWithDrawableIconPreview(composer, 0);
+            if (ComposerKt.isTraceInProgress()) {
+                ComposerKt.traceEventEnd();
+            }
+        } else {
+            composer.skipToGroupEnd();
+        }
+        return Unit.INSTANCE;
+    }
+}

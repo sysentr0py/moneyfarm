@@ -1,0 +1,64 @@
+package com.moneyfarm.sections.investiblecash.viewholders;
+
+import android.view.LayoutInflater;
+import android.view.ViewGroup;
+import android.widget.TextView;
+import androidx.constraintlayout.widget.ConstraintLayout;
+import androidx.recyclerview.widget.RecyclerView;
+import com.moneyfarm.databinding.EntryInvestibleCashSectionTitleBinding;
+import com.moneyfarm.ds.DSExtensionsKt;
+import com.moneyfarm.sections.investiblecash.models.SectionTitleUiModel;
+import io.sentry.protocol.Device;
+import kotlin.Metadata;
+import kotlin.jvm.internal.DefaultConstructorMarker;
+import kotlin.jvm.internal.Intrinsics;
+
+/* compiled from: ViewHolderSectionTitle.kt */
+@Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\b\u0007\u0018\u0000 \n2\u00020\u0001:\u0001\nB\u0011\b\u0002\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005J\u000e\u0010\u0006\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\tR\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u000b"}, d2 = {"Lcom/moneyfarm/sections/investiblecash/viewholders/ViewHolderSectionTitle;", "Landroidx/recyclerview/widget/RecyclerView$ViewHolder;", "binding", "Lcom/moneyfarm/databinding/EntryInvestibleCashSectionTitleBinding;", "<init>", "(Lcom/moneyfarm/databinding/EntryInvestibleCashSectionTitleBinding;)V", "bind", "", Device.JsonKeys.MODEL, "Lcom/moneyfarm/sections/investiblecash/models/SectionTitleUiModel;", "Companion", "app_playStoreRelease"}, k = 1, mv = {2, 2, 0}, xi = ConstraintLayout.LayoutParams.Table.LAYOUT_CONSTRAINT_VERTICAL_CHAINSTYLE)
+/* loaded from: classes10.dex */
+public final class ViewHolderSectionTitle extends RecyclerView.ViewHolder {
+    private final EntryInvestibleCashSectionTitleBinding binding;
+
+    /* renamed from: Companion, reason: from kotlin metadata */
+    public static final Companion INSTANCE = new Companion(null);
+    public static final int $stable = 8;
+
+    public /* synthetic */ ViewHolderSectionTitle(EntryInvestibleCashSectionTitleBinding entryInvestibleCashSectionTitleBinding, DefaultConstructorMarker defaultConstructorMarker) {
+        this(entryInvestibleCashSectionTitleBinding);
+    }
+
+    private ViewHolderSectionTitle(EntryInvestibleCashSectionTitleBinding entryInvestibleCashSectionTitleBinding) {
+        super(entryInvestibleCashSectionTitleBinding.getRoot());
+        this.binding = entryInvestibleCashSectionTitleBinding;
+    }
+
+    /* compiled from: ViewHolderSectionTitle.kt */
+    @Metadata(d1 = {"\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u000e\u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u0007¨\u0006\b"}, d2 = {"Lcom/moneyfarm/sections/investiblecash/viewholders/ViewHolderSectionTitle$Companion;", "", "<init>", "()V", "get", "Lcom/moneyfarm/sections/investiblecash/viewholders/ViewHolderSectionTitle;", "parent", "Landroid/view/ViewGroup;", "app_playStoreRelease"}, k = 1, mv = {2, 2, 0}, xi = ConstraintLayout.LayoutParams.Table.LAYOUT_CONSTRAINT_VERTICAL_CHAINSTYLE)
+    /* loaded from: classes10.dex */
+    public static final class Companion {
+        public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {
+            this();
+        }
+
+        private Companion() {
+        }
+
+        public final ViewHolderSectionTitle get(ViewGroup parent) {
+            Intrinsics.checkNotNullParameter(parent, "parent");
+            EntryInvestibleCashSectionTitleBinding inflate = EntryInvestibleCashSectionTitleBinding.inflate(LayoutInflater.from(parent.getContext()), parent, false);
+            Intrinsics.checkNotNullExpressionValue(inflate, "inflate(...)");
+            return new ViewHolderSectionTitle(inflate, null);
+        }
+    }
+
+    public final void bind(SectionTitleUiModel model) {
+        Intrinsics.checkNotNullParameter(model, "model");
+        EntryInvestibleCashSectionTitleBinding entryInvestibleCashSectionTitleBinding = this.binding;
+        TextView sectionTitleTitle = entryInvestibleCashSectionTitleBinding.sectionTitleTitle;
+        Intrinsics.checkNotNullExpressionValue(sectionTitleTitle, "sectionTitleTitle");
+        DSExtensionsKt.setTextAndHideIfEmpty(sectionTitleTitle, model.getTitle());
+        TextView sectionTitleSubtitle = entryInvestibleCashSectionTitleBinding.sectionTitleSubtitle;
+        Intrinsics.checkNotNullExpressionValue(sectionTitleSubtitle, "sectionTitleSubtitle");
+        DSExtensionsKt.setTextAndHideIfEmpty(sectionTitleSubtitle, model.getSubtitle());
+    }
+}
